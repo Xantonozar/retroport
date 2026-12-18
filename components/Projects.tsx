@@ -45,30 +45,6 @@ export const projects = [
     images: ['/projects/roast-my-anilist.jpg']
   },
   {
-    id: 15,
-    title: 'Danzer',
-    filename: 'danzer.agency',
-    type: 'ORGANIZATIONAL',
-    description: 'Software agency site for Danzer — web shops and order systems for small businesses.',
-    imageUrl: '/projects/danzer.jpg',
-    color: 'bg-vivid-purple',
-    websiteUrl: 'https://dport-eight.vercel.app/',
-    techStack: ['Next.js', 'MERN', 'Tailwind'],
-    images: ['/projects/danzer.jpg']
-  },
-  {
-    id: 16,
-    title: 'Shitronga Tickets',
-    filename: 'shitronga.tix',
-    type: 'WEB_APP',
-    description: 'Organizer-only ticket booking and counter-sales system for a university film festival.',
-    imageUrl: '/projects/shitronga-tickets.jpg',
-    color: 'bg-vivid-blue',
-    websiteUrl: 'https://shit-ronga-tickets.vercel.app',
-    techStack: ['Next.js', 'Tailwind', 'Vercel'],
-    images: ['/projects/shitronga-tickets.jpg']
-  },
-  {
     id: 17,
     title: 'VELMARA HOMME',
     filename: 'velmara.look',
