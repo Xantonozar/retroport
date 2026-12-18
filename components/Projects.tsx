@@ -9,6 +9,102 @@ import { ExternalLink, Eye } from 'lucide-react';
 
 export const projects = [
   {
+    id: 12,
+    title: 'Kaikansen',
+    filename: 'kaikansen.apk',
+    type: 'MOBILE_APP',
+    description: 'Anime tracking app for Android with AniList sync, playlists and a NestJS API backend.',
+    imageUrl: '/projects/kaikansen.jpg',
+    color: 'bg-vivid-yellow',
+    websiteUrl: 'https://github.com/Xantonozar/kaikansen-app',
+    techStack: ['Expo', 'React Native', 'NestJS', 'MongoDB'],
+    images: ['/projects/kaikansen.jpg']
+  },
+  {
+    id: 13,
+    title: 'Restiva',
+    filename: 'restiva.shop',
+    type: 'E-COMMERCE',
+    description: 'Live comforter shop with COD checkout, order tracking, coupons and a full admin panel.',
+    imageUrl: '/projects/restiva.jpg',
+    color: 'bg-vivid-green',
+    websiteUrl: 'https://restiva.shop',
+    techStack: ['Next.js', 'Cloudflare D1', 'Tailwind'],
+    images: ['/projects/restiva.jpg']
+  },
+  {
+    id: 14,
+    title: 'Roast My AniList',
+    filename: 'roast.exe',
+    type: 'WEB_APP',
+    description: 'AI roasts your AniList taste from your real stats — shareable roast cards included.',
+    imageUrl: '/projects/roast-my-anilist.jpg',
+    color: 'bg-vivid-pink',
+    websiteUrl: 'https://roast-my-anilist.vercel.app/',
+    techStack: ['Next.js', 'Gemini AI', 'AniList API'],
+    images: ['/projects/roast-my-anilist.jpg']
+  },
+  {
+    id: 15,
+    title: 'Danzer',
+    filename: 'danzer.agency',
+    type: 'ORGANIZATIONAL',
+    description: 'Software agency site for Danzer — web shops and order systems for small businesses.',
+    imageUrl: '/projects/danzer.jpg',
+    color: 'bg-vivid-purple',
+    websiteUrl: 'https://dport-eight.vercel.app/',
+    techStack: ['Next.js', 'MERN', 'Tailwind'],
+    images: ['/projects/danzer.jpg']
+  },
+  {
+    id: 16,
+    title: 'Shitronga Tickets',
+    filename: 'shitronga.tix',
+    type: 'WEB_APP',
+    description: 'Organizer-only ticket booking and counter-sales system for a university film festival.',
+    imageUrl: '/projects/shitronga-tickets.jpg',
+    color: 'bg-vivid-blue',
+    websiteUrl: 'https://shit-ronga-tickets.vercel.app',
+    techStack: ['Next.js', 'Tailwind', 'Vercel'],
+    images: ['/projects/shitronga-tickets.jpg']
+  },
+  {
+    id: 17,
+    title: 'VELMARA HOMME',
+    filename: 'velmara.look',
+    type: 'UI_DESIGN',
+    description: 'Fictional luxury menswear atelier site — multipage lookbook with editorial photography.',
+    imageUrl: 'https://velmara-homme.vercel.app/images/photo-p3.jpg',
+    color: 'bg-vivid-yellow',
+    websiteUrl: 'https://velmara-homme.vercel.app',
+    techStack: ['Next.js', 'GSAP', 'Tailwind'],
+    images: ['https://velmara-homme.vercel.app/images/photo-p3.jpg']
+  },
+  {
+    id: 18,
+    title: 'ANIMEYA',
+    filename: 'animeya.shop',
+    type: 'E-COMMERCE',
+    description: 'Retro city-pop anime merch shop demo with COD-first shopping for Bangladesh.',
+    imageUrl: '/projects/animeya.jpg',
+    color: 'bg-vivid-green',
+    websiteUrl: 'https://animeya-nine.vercel.app',
+    techStack: ['JavaScript', 'GSAP', 'CSS'],
+    images: ['/projects/animeya.jpg']
+  },
+  {
+    id: 19,
+    title: 'Meridian Premium Travel',
+    filename: 'meridian.travel',
+    type: 'WEB_APP',
+    description: 'Fictional premium travel site with a 3D clay globe and enquiry flow, MERN backed.',
+    imageUrl: '/projects/meridian-premium-travel.jpg',
+    color: 'bg-vivid-pink',
+    websiteUrl: 'https://meridian-mern.onrender.com',
+    techStack: ['React', 'Node.js', 'Three.js', 'MongoDB'],
+    images: ['/projects/meridian-premium-travel.jpg']
+  },
+  {
     id: 1,
     title: 'BillKhata',
     filename: 'bill_khata.exe',
@@ -19,6 +115,138 @@ export const projects = [
     websiteUrl: 'https://bilkhata.vercel.app',
     techStack: ['React', 'Node.js', 'MongoDB', 'Express'],
     images: ['https://res.cloudinary.com/chirkut/image/upload/v1770390838/Screenshot_2026-02-06_210623_wqovdt.png']
+  },
+  {
+    id: 5,
+    title: 'AUST ESWC',
+    filename: 'eswc_main.exe',
+    type: 'ORGANIZATIONAL',
+    description: 'Official website for AUST Environmental and Social Welfare Club. Solo developed project.',
+    imageUrl: 'https://res.cloudinary.com/chirkut/image/upload/v1770390839/Screenshot_2026-02-06_210740_b7shfb.png',
+    color: 'bg-vivid-blue',
+    websiteUrl: 'https://austeswc.org',
+    techStack: ['React', 'Node.js', 'Tailwind'],
+    images: ['https://res.cloudinary.com/chirkut/image/upload/v1770390839/Screenshot_2026-02-06_210740_b7shfb.png']
+  },
+  {
+    id: 20,
+    title: 'Fxology Clone',
+    filename: 'fxology.clone',
+    type: 'UI_DESIGN',
+    description: 'Clone study of a prop-firm landing — Three.js helix, globe and scroll-driven 3D, all code.',
+    imageUrl: '/projects/fxology-clone.jpg',
+    color: 'bg-vivid-purple',
+    websiteUrl: 'https://fxology-clone.pages.dev/',
+    techStack: ['Next.js', 'Three.js', 'GSAP'],
+    images: ['/projects/fxology-clone.jpg']
+  },
+  {
+    id: 21,
+    title: 'Zyra Accessories',
+    filename: 'zyra.shop',
+    type: 'E-COMMERCE',
+    description: 'Luxury accessories store concept with full cart, checkout and order-tracking flow.',
+    imageUrl: '/projects/zyra-accessories.jpg',
+    color: 'bg-vivid-blue',
+    websiteUrl: 'https://zyra-accessories.pages.dev/',
+    techStack: ['Next.js', 'GSAP', 'Tailwind'],
+    images: ['/projects/zyra-accessories.jpg']
+  },
+  {
+    id: 22,
+    title: 'Maison Claire+',
+    filename: 'maison.claire',
+    type: 'E-COMMERCE',
+    description: 'Fashion store concept — multipage shop, wishlist, cart and demo checkout.',
+    imageUrl: '/projects/maison-claire.jpg',
+    color: 'bg-vivid-yellow',
+    websiteUrl: 'https://maison-claire-7om.pages.dev/',
+    techStack: ['Next.js', 'GSAP', 'Tailwind'],
+    images: ['/projects/maison-claire.jpg']
+  },
+  {
+    id: 23,
+    title: 'Bruma Lookbook',
+    filename: 'bruma.look',
+    type: 'UI_DESIGN',
+    description: 'Menswear lookbook clone — nine-look coverflow runway with garment click-to-focus.',
+    imageUrl: '/projects/bruma-lookbook.jpg',
+    color: 'bg-vivid-green',
+    websiteUrl: 'https://bruma-lookbook.pages.dev/',
+    techStack: ['Next.js', 'GSAP', 'Tailwind'],
+    images: ['/projects/bruma-lookbook.jpg']
+  },
+  {
+    id: 24,
+    title: 'Find Your Right Place',
+    filename: 'right_place.travel',
+    type: 'UI_DESIGN',
+    description: 'Travel stays concept with pinned scroll parallax, stays, places and trip planning.',
+    imageUrl: '/projects/find-your-right-place.jpg',
+    color: 'bg-vivid-pink',
+    websiteUrl: 'https://find-your-right-place.pages.dev/',
+    techStack: ['Next.js', 'GSAP', 'Tailwind'],
+    images: ['/projects/find-your-right-place.jpg']
+  },
+  {
+    id: 25,
+    title: 'Autumn Nature Reserve',
+    filename: 'autumn.reserve',
+    type: 'WEB_APP',
+    description: 'Nature reserve site clone — parallax illustrated scenes, tours, tickets and journal.',
+    imageUrl: '/projects/autumn-nature-reserve.jpg',
+    color: 'bg-vivid-purple',
+    websiteUrl: 'https://autumn-nature-reserve.pages.dev/',
+    techStack: ['JavaScript', 'GSAP', 'CSS'],
+    images: ['/projects/autumn-nature-reserve.jpg']
+  },
+  {
+    id: 26,
+    title: 'Meow & More',
+    filename: 'meow.more',
+    type: 'E-COMMERCE',
+    description: 'Paw-doodle cat shop clone with playful micro-animations and fly-to-cart.',
+    imageUrl: '/projects/meow-and-more.jpg',
+    color: 'bg-vivid-blue',
+    websiteUrl: 'https://mewnmore-paw-clone.pages.dev/',
+    techStack: ['React', 'GSAP', 'Tailwind'],
+    images: ['/projects/meow-and-more.jpg']
+  },
+  {
+    id: 27,
+    title: 'Remove Poverty',
+    filename: 'remove_poverty.org',
+    type: 'ORGANIZATIONAL',
+    description: 'Membership organisation site built from a Bangla brief, presented in English.',
+    imageUrl: '/projects/remove-poverty.jpg',
+    color: 'bg-vivid-yellow',
+    websiteUrl: 'https://remove-poverty.vercel.app/',
+    techStack: ['HTML', 'CSS', 'JavaScript'],
+    images: ['/projects/remove-poverty.jpg']
+  },
+  {
+    id: 28,
+    title: 'Poetry Flipbook',
+    filename: 'poetry.book',
+    type: 'CREATIVE',
+    description: 'My poems and stories as a drag-to-flip diary with handwritten Bangla type and page sound.',
+    imageUrl: '/projects/poetry-flipbook.jpg',
+    color: 'bg-vivid-green',
+    websiteUrl: 'https://zadid-poetry-flipbook.pages.dev/',
+    techStack: ['JavaScript', 'StPageFlip', 'CSS'],
+    images: ['/projects/poetry-flipbook.jpg']
+  },
+  {
+    id: 29,
+    title: 'Murakami Book Clone',
+    filename: 'murakami.book',
+    type: 'UI_DESIGN',
+    description: 'Book-discovery clone — FLIP morph into a physical book-open excerpt reader.',
+    imageUrl: '/projects/murakami-book-clone.jpg',
+    color: 'bg-vivid-pink',
+    websiteUrl: 'https://murakami-book-clone.pages.dev/',
+    techStack: ['Next.js', 'GSAP', 'Tailwind'],
+    images: ['/projects/murakami-book-clone.jpg']
   },
   {
     id: 2,
@@ -55,18 +283,6 @@ export const projects = [
     websiteUrl: 'https://aamgo.vercel.app',
     techStack: ['Next.js', 'Tailwind', 'E-commerce'],
     images: ['https://res.cloudinary.com/chirkut/image/upload/v1770390854/Screenshot_2026-02-06_210723_tl2ulb.png']
-  },
-  {
-    id: 5,
-    title: 'AUST ESWC',
-    filename: 'eswc_main.exe',
-    type: 'ORGANIZATIONAL',
-    description: 'Official website for AUST Environmental and Social Welfare Club. Solo developed project.',
-    imageUrl: 'https://res.cloudinary.com/chirkut/image/upload/v1770390839/Screenshot_2026-02-06_210740_b7shfb.png',
-    color: 'bg-vivid-blue',
-    websiteUrl: 'https://austeswc.org',
-    techStack: ['React', 'Node.js', 'Tailwind'],
-    images: ['https://res.cloudinary.com/chirkut/image/upload/v1770390839/Screenshot_2026-02-06_210740_b7shfb.png']
   },
   {
     id: 11,
@@ -139,7 +355,7 @@ export const projects = [
     websiteUrl: 'https://unidinee.vercel.app',
     techStack: ['React', 'DaisyUI', 'Chakra UI'],
     images: ['https://res.cloudinary.com/chirkut/image/upload/v1770390840/Screenshot_2026-02-06_211002_degu1u.png']
-  }
+    }
 ];
 
 const Projects: React.FC = () => {
